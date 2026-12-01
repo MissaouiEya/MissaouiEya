@@ -1,37 +1,46 @@
-# Hi there, I'm Missaoui Eya 👋
+# Hi, I'm Eya Missaoui 👋
 
-I'm a recent graduate in Information and Communication Technology from the High Institute of Informatics and Mathematics of Monastir. Currently, I'm pursuing a degree in Embedded Systems and IoT Engineering at Polytech of Monastir. At 21 years old, I’m passionate about technology and how it can enhance our daily lives.
+**Final-year Electrical Engineering student** at the Private Polytechnic School of Monastir (Tunisia), working at the intersection of **robotics, embedded systems and AI**.
 
-## 🚀 Projects
+🎯 Currently looking for a **final-year internship (PFE), February – June 2027**, in robotics, embedded AI or computer vision.
 
-### IoT Projects
-- **Smart House**: Developed a home automation system to control lighting and appliances remotely.
-- **Voice Control with Mobile App**: Created an app that allows users to control devices using voice commands.
-- **Temperature and Humidity Control System**: Designed an application that monitors and controls temperature and humidity levels using Firebase for real-time data management.
+---
 
-### PFA 
-**Facial Recognition and Hand Sign Control System**: Developed a system that uses facial recognition and hand signs to turn an LED on and off. This innovative project integrates computer vision with IoT to create a user-friendly interface for device control.
-  
-### PFE (Final Year Project)
-- **Secure Communication System for Nano-Satellites**: Designed and implemented a secure communication system using LoRa technology and encryption algorithms. This project focused on ensuring data integrity and confidentiality for satellite communications.
+## 🔧 What I work on
 
-## 💼 Internships
-- **Tunisie Telecom**: Gained experience in telecommunications and network management.
-- **Tech Inventor Center**: Collaborated on innovative technology projects and prototypes.
-- **Labo of FSM**: Worked on various electronic engineering projects.
-- **Electronic Engineering Center**: Engaged in hands-on experiences in electronic design and applications.
-  
-## 🌱 Currently Learning
-- Embedded Systems
-- Internet of Things (IoT) Engineering
+- **Robotics:** ROS 2, Gazebo, LiDAR and camera fusion, Kalman-filter tracking, autonomous navigation
+- **Embedded systems:** STM32, ESP32, Raspberry Pi, Arduino, Embedded C, FreeRTOS, sensors and motor control
+- **AI and computer vision:** Deep Learning (NVIDIA certified), OpenCV, image classification, industrial vision (Cognex In-Sight)
+- **IoT and communication:** LoRa, wireless links, lightweight cryptography (SPECK), mobile dashboards
+- **Control:** PID regulation, LabVIEW, TIA Portal
 
-  ## 🎉 Interests
-- Watching anime
-- Participating in robotics competitions
-- Kickboxing and sports
+---
 
-## 💬 Let's Connect!
-Feel free to reach out to me for collaboration or discussions about IoT, embedded systems, or any tech-related topics!
+## 🚀 Featured projects
 
-[Your LinkedIn Profile] | [Your Email Address] | [Your Twitter Profile]
+| Project | Stack | What it does |
+|---|---|---|
+| **Autonomous person-following robot** | ROS 2, Gazebo, camera, LiDAR, Python | Detects and follows a person with Kalman-filter tracking and obstacle avoidance |
+| **Secure satellite–ground station link** | Raspberry Pi, ESP32, LoRa, SPECK | Encrypted long-range data link with a mobile app for sensor data and images |
+| **Industrial vision inspection** | Cognex In-Sight EasyBuilder | PASS/FAIL inspection of metal parts: hole presence, surface defects, width tolerance |
+| **Facial recognition access control** | Raspberry Pi, OpenCV | Automated access control with administrator notifications |
+| **Plant disease detection** | Computer vision, classification | Detects and classifies plant diseases from images |
+| **Embedded cardiac monitoring** | ESP32, MAX30102 | Heart rate and SpO2 measurement with wireless communication |
+| **Autonomous all-terrain robot** | ESP32, BTS drivers, DC motors, QTR sensors | Motor control and sensor-based navigation |
 
+---
+
+## 💼 Experience
+
+- **Enova Robotics** — AI-Robotics Engineering Intern (2026)
+- **Faculty of Science Laboratory, Monastir** — Bachelor's final-year project (2024)
+- **B Society (AIESEC, Egypt)** — Web Development Intern (2025)
+- **Tech Inventor** — Technical Intern, PID temperature control (2023)
+- **Tunisie Telecom** — Network Intern (2022)
+
+---
+
+## 📫 Contact
+
+- LinkedIn: [linkedin.com/in/missaoui-eya-758933244](https://www.linkedin.com/in/missaoui-eya-758933244/)
+- Email: missaouieya0@gmail.com
